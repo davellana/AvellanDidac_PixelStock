@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\EmpleatController;
 use App\Http\Controllers\ProducteController;
+use App\Http\Controllers\CategoriaController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -26,4 +27,20 @@ Route::get('/productes', [ProducteController::class, 'index'])
 
 Route::get('/productes/plataforma/{plataforma}', [ProducteController::class, 'perPlataforma'])
     ->name('productes.plataforma');
+
+Route::get('/categories', [CategoriaController::class, 'index'])
+    ->name('categories.index');
+
+Route::middleware('auth')->group(function () {
+
+    Route::get('/productes', [ProducteController::class, 'index'])
+        ->name('productes.index');
+
+    Route::get('/productes/plataforma/{plataforma}', [ProducteController::class, 'perPlataforma'])
+        ->name('productes.plataforma');
+
+    Route::get('/categories', [CategoriaController::class, 'index'])
+        ->name('categories.index');
+
+});
 
