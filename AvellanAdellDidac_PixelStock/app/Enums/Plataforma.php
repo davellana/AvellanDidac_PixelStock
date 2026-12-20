@@ -10,5 +10,4 @@ enum Plataforma: string
     case GAMEBOY = 'GAMEBOY';
     case N64 = 'N64';
     case PLAYSTATION = 'PLAYSTATION';
-
 }

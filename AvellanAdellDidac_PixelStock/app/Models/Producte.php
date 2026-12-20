@@ -13,9 +13,7 @@ class Producte extends Model
 
     protected function casts(): array
     {
-        return [
-            'plataforma' => Plataforma::class,
-            'preu_venda' => 'decimal:2',
+        return ['plataforma' => Plataforma::class, 'preu_venda' => 'decimal:2',
         ];
     }
 }

@@ -6,14 +6,20 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-
     public function up(): void
     {
         Schema::create('productes', function (Blueprint $table) {
             $table->id();
             $table->string('sku', 12)->unique();
             $table->string('nom', 100);
-            $table->enum('plataforma', ['NES','SNES','MEGADRIVE','GAMEBOY','N64','PLAYSTATION']);
+            $table->enum('plataforma', [
+                'NES',
+                'SNES',
+                'MEGADRIVE',
+                'GAMEBOY',
+                'N64',
+                'PLAYSTATION'
+            ]);
             $table->decimal('preu_venda', 8, 2);
             $table->timestamps();
         });

@@ -20,5 +20,10 @@ Route::get('/empleats', [EmpleatController::class, 'index'])->name('empleats.ind
 Route::get('/empleats/departament/{departament}', [EmpleatController::class, 'perDepartament'])
     ->name('empleats.departament');
 
+
 Route::get('/productes', [ProducteController::class, 'index'])
     ->name('productes.index');
+
+Route::get('/productes/plataforma/{plataforma}', [ProducteController::class, 'perPlataforma'])
+    ->name('productes.plataforma');
+
