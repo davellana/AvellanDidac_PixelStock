@@ -9,9 +9,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('productes', function (Blueprint $table) {
-            $table->foreignId('categoria_id')
-                ->nullable()
-                ->constrained('categories');
+            $table->foreignId('categoria_id')->nullable()->constrained('categories');
         });
     }
 

@@ -27,6 +27,9 @@ Route::get('/productes', [ProducteController::class, 'index'])
 
 Route::get('/productes/plataforma/{plataforma}', [ProducteController::class, 'perPlataforma'])
     ->name('productes.plataforma');
+//PerCategoria
+Route::get('/productes/categoria/{categoria}', [ProducteController::class, 'perCategoria'])
+    ->name('productes.categoria');
 
 Route::get('/categories', [CategoriaController::class, 'index'])
     ->name('categories.index');
